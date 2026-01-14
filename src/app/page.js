@@ -20,7 +20,7 @@ export default function Home() {
       </div>
 
       {/* Koyu overlay */}
-      <div className="absolute inset-0 bg-black/20 backdrop-blur-sm" />
+      <div className="absolute inset-0 bg-black/20 backdrop-blur-s" />
 
       {/* İçerik */}
       <div className="relative z-10">
